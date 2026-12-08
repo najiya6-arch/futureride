@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Meet the Future Ride electric bike collection. Find your model and make the everyday a little more electric.">
+  <title>Future Ride — Move into what’s next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Future Ride home"><span class="wordmark-mark" aria-hidden="true">F</span>FUTURE<span class="wordmark-light">RIDE</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#models">The collection</a>
+      <a href="#story">Our way forward</a>
+    </nav>
+    <a class="header-cta" href="#models">Find your ride <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A DIFFERENT KIND OF DRIVE</p>
+        <h1>Make room<br>for <em>what’s next.</em></h1>
+        <p class="hero-lede">Meet the electric bikes that make the everyday feel like a way forward.</p>
+        <a class="button button-dark" href="#models">Explore the collection <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span class="note-dot"></span> YOUR NEXT RIDE STARTS HERE</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="A bicycle ready for an open-road ride">
+        <div class="hero-image-shade"></div>
+        <span class="image-label">FIND YOUR OWN PACE</span>
+        <span class="image-index">01 — 04</span>
+        <div class="hero-stamp"><span>THE FUTURE</span><strong>IS<br>YOURS</strong><span>TO RIDE</span></div>
+      </div>
+      <div class="hero-bottom"><span>BUILT FOR THE IN-BETWEEN</span><span>01 / INTRODUCTION</span></div>
+    </section>
+
+    <section class="collection section-wrap" id="models">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> THE LINEUP</p><h2>Four ways to<br><em>get out there.</em></h2></div>
+        <p class="section-intro">Different names. Different energy. One feeling: the freedom to take the long way home.</p>
+      </div>
+      <div class="model-grid">
+        <!-- PRODUCT_CARDS -->
+      </div>
+      <div class="collection-foot"><span>01—04 / THE FUTURE RIDE COLLECTION</span><a href="#contact">Not sure which one? Talk to us <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <div class="manifesto-mark" aria-hidden="true">FR<span>+</span></div>
+      <div class="manifesto-content"><p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE MORE POSSIBILITY</p><h2>Less waiting.<br><em>More living.</em></h2><p>The best part of the day might be the ride there. Future Ride is here for the small detours, the fresh starts, and every plan that begins with “let’s go.”</p><a class="text-link light-link" href="#models">Get to know the lineup <span aria-hidden="true">↗</span></a></div>
+      <div class="manifesto-side">POWERED BY CURIOSITY<br>AND A FULL BATTERY*</div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT MOVE</p>
+      <div class="contact-row"><h2>Ready when<br><em>you are.</em></h2><div class="contact-action"><p>Tell us what you’re looking for. We’ll help you find the right ride.</p><a class="button button-dark" href="mailto:{{SALES_EMAIL}}?subject=Future%20Ride%20enquiry">Talk to our team <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark footer-wordmark" href="#home"><span class="wordmark-mark" aria-hidden="true">F</span>FUTURE<span class="wordmark-light">RIDE</span></a><span>GO A LITTLE FURTHER.</span><span>© <span id="year">2026</span> FUTURE RIDE</span></footer>
+
+  <dialog class="enquiry-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close enquiry form">×</button></form>
+    <p class="eyebrow"><span class="eyebrow-line"></span> LET’S TALK RIDES</p>
+    <h2 id="dialog-title">Meet your<br><em>next favorite.</em></h2>
+    <p class="dialog-copy">A few details and we’ll get the conversation rolling.</p>
+    <form class="enquiry-form" id="enquiry-form" data-sales-email="{{SALES_EMAIL}}">
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+      <label>I'm interested in<select name="model" id="model-select" required><option value="" disabled selected>Choose a model</option><option>ENOVA</option><option>EMAX</option><option>ELITE</option><option>EGO</option></select></label>
+      <button class="button button-dark" type="submit">Start an enquiry <span aria-hidden="true">↗</span></button>
+    </form>
+  </dialog>
+</body>
+</html>
